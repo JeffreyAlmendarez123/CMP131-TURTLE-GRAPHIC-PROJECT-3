@@ -66,3 +66,4 @@ draw_roof(____, ____)               # Matching side length, then roof color vari
 # Keep these final commands at the end.
 turtle.hideturtle()
 turtle.done()
+
